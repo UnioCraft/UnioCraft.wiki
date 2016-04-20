@@ -1,1 +1,1 @@
-"Anasayfa":https://github.com/UnioDex/UnioCraft/wiki | "Güncellemeler":https://github.com/UnioDex/UnioCraft/wiki/G%C3%BCncellemelerq | "FPS Arttırma":https://github.com/UnioDex/UnioCraft/wiki/Minecraft-1.8-FPS-Artt%C4%B1rma
+"Anasayfa":https://github.com/UnioDex/UnioCraft/wiki | "Güncellemeler":https://github.com/UnioDex/UnioCraft/wiki/G%C3%BCncellemeler | "FPS Arttırma":https://github.com/UnioDex/UnioCraft/wiki/Minecraft-1.8-FPS-Artt%C4%B1rma
