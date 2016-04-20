@@ -1,4 +1,3 @@
-# Güncellemeler
 Sunucumuzda yaptığımız tüm değişiklikler artık bu sayfada yayınlanıyor!
 
 ## SurvivalGames
