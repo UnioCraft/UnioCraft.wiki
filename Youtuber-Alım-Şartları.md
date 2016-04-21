@@ -7,7 +7,7 @@ Youtuber sunucumuzda olan bir rütbedir. Şu an için sadece SurvivalGames ve Lo
 Youtuber olmak için bazı ön koşullar vardır. Ön koşulları sağlayan kişiler için yönetim grubunda bir toplantı yapılır ve oylama yapılır. Oylama sonucunda Youtuber alımı gerçekleştirilir ya da gerçekleştirilmez. Eğer ön koşullara uyduğunuzu düşünüyorsanız basvuru@uniocraft.com adresine isteğinizle ilgili mail atınız.
 
 ### Ön Koşullar nelerdir?
-- En az 5.0000 abone sahibi olmalısınız.
+- En az 5.000 abone sahibi olmalısınız.
 - Aboneler aktif olmalı ve hiç bir şekilde bot üyeliklerle oluşturulmuş olmamalı.
 - Kanalın izlenme, beğenme ve yorum oranları abone oranlarıyla denk olmalı. Çok yüksek bir abone sayısına çok düşük izlenme, yorum veya beğeni geliyorsa abonelerin aktif olmadığı veya bot olduğu anlaşılır.
 - Sunucumuzda en az 3 video çekmiş olmalısınız. Ayrıca Youtuber rütbesini aldıktan sonra her hafta en az bir video atmaya devam etmelisiniz.
