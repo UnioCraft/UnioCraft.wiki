@@ -1,37 +1,27 @@
+# Güncellemeler
 Sunucumuzda yaptığımız tüm değişiklikler artık bu sayfada yayınlanıyor!
-
-## SurvivalGames
-#### 3.2.0:
-- Oyuncuların görünmez olup diğer oyuncuları öldürmesi sorunu çözüldü.
-- Görünmezlik sorununu gidermek için oyuna "Başlıyor" esnasında giriş yapmayı engelledik. Bu geçici bir çözümdür. İleride bu engel kalkacaktır.
-- Artık vuruş makroları hile koruması tarafından daha hızlı yakalanıyor.
-
-#### 3.1.1
-- USG Angel haritasındaki sandıkların sayısı arttırıldı.
-- Climb adı verilen hile korumasındaki sorun giderildi. Artık hilesiz oyuncuları atmıyor.
-
-#### 3.1
-- Sezon 3'e geçiş yapıldı.
-- Websitemize yeni istatistikler eklendi.
-- Winds of Change haritasında bir spawn noktasında 2 kişi doğma sorunu çözüldü.
-- Adrenaline haritasında bir spawn noktasında 2 kişi doğma sorunu çözüldü.
-- Winds of Change haritasında ölüm oyununa yan yana başlama sorunu çözüldü.
-- Adrenaline haritasında ölüm oyununa yan yana başlama sorunu çözüldü.
-- Olta dayanıklılığı arttırıldı.
-
-#### 3.0
-- Sezon 3 güncellemesi hakkında detaylar için [tıklayın.] (https://github.com/UnioDex/UnioCraft/blob/master/Sezon3.md)
-
-## Lobi
-#### 3.1.1:
-- Artık her 15 dakikada bir çevredeki tüm oklar siliniyor. NPC'lere yapışıp çıkmak bilmeyen oklar için bu yeniliği yaptık.
-- Survival NPC'si köylü zombi olarak değiştirildi. Enderman çok fazla bugda kaldığı için bu değişikliği yapmak zorunda kaldık.
-- /join komutu kullanılamama sorunu çözüldü. Şu an için /join sg, /join solosg ve /join teamsg kullanabilirsiniz.
-- Bossların üstüne oyunları kaç kişinin oynadığı eklendi.
-
-#### 3.1:
-- VIP oyuncuların /vipol komutunu kullanırken üyelik bulunamaması sorunu çözüldü.
-- Lobi yayının kırılması engellendi.
-- Artık oyuna girildiğinde sohbet temizleniyor.
-- Tab listesine rütbeler eklendi.
-- Lobi sayısı 5'e çıkarıldı ve her lobi 50 kişilik yapıldı. Bu, lagı büyük ölçüde azalttı.
+- __[Skyblock] [2.0]__ Örse spawner ve mantar koyulması engellendi. Potansiyel spawner dolandırıcılığı engellenmiş oldu. 
+- __[SurvivalGames] [3.2.1]__ Oyuncuların oyundan çıktığında veya atıldığında eşyalarının düşmeme sorunu çözüldü.
+- __[SurvivalGames] [3.2.0]__ Oyuncuların görünmez olup diğer oyuncuları öldürmesi sorunu çözüldü.
+- __[SurvivalGames] [3.2.0]__ Görünmezlik sorununu gidermek için oyuna "Başlıyor" esnasında giriş yapmayı engelledik. Bu geçici bir çözümdür. İleride bu engel kalkacaktır.
+- __[SurvivalGames] [3.2.0]__ Artık vuruş makroları hile koruması tarafından daha hızlı yakalanıyor.
+- __[Lobi] [3.1.1]__ Artık her 15 dakikada bir çevredeki tüm oklar siliniyor. NPC'lere yapışıp çıkmak bilmeyen oklar için bu yeniliği yaptık.
+- __[Lobi] [3.1.1]__ Survival NPC'si köylü zombi olarak değiştirildi. Enderman çok fazla bugda kaldığı için bu değişikliği yapmak zorunda kaldık.
+- __[Lobi] [3.1.1]__ /join komutu kullanılamama sorunu çözüldü. Şu an için /join sg, /join solosg ve /join teamsg kullanabilirsiniz.
+- __[Lobi] [3.1.1]__ Bossların üstüne oyunları kaç kişinin oynadığı eklendi.
+- __[SurvivalGames] [3.1.1]__ USG Angel haritasındaki sandıkların sayısı arttırıldı.
+- __[SurvivalGames] [3.1.1]__ Climb adı verilen hile korumasındaki sorun giderildi. Artık hilesiz oyuncuları atmıyor.
+- __[SurvivalGames] [3.1.0]__ Sezon 3'e geçiş yapıldı.
+- __[SurvivalGames] [3.1.0]__ Websitemize yeni istatistikler eklendi.
+- __[SurvivalGames] [3.1.0]__ Winds of Change haritasında bir spawn noktasında 2 kişi doğma sorunu çözüldü.
+- __[SurvivalGames] [3.1.0]__ Adrenaline haritasında bir spawn noktasında 2 kişi doğma sorunu çözüldü.
+- __[SurvivalGames] [3.1.0]__ Winds of Change haritasında ölüm oyununa yan yana başlama sorunu çözüldü.
+- __[SurvivalGames] [3.1.0]__ Adrenaline haritasında ölüm oyununa yan yana başlama sorunu çözüldü.
+- __[SurvivalGames] [3.1.0]__ Olta dayanıklılığı arttırıldı.
+- __[Lobi] [3.1.0]__ VIP oyuncuların /vipol komutunu kullanırken üyelik bulunamaması sorunu çözüldü.
+- __[Lobi] [3.1.0]__ Lobi yayının kırılması engellendi.
+- __[Lobi] [3.1.0]__ Artık oyuna girildiğinde sohbet temizleniyor.
+- __[Lobi] [3.1.0]__ Tab listesine rütbeler eklendi.
+- __[Lobi] [3.1.0]__ Lobi sayısı 5'e çıkarıldı ve her lobi 50 kişilik yapıldı. Bu, lagı büyük ölçüde azalttı.
+- __[SurvivalGames] [3.0.0]__ Sezon 3 güncellemesi hakkında detaylar için [tıklayın.] (https://github.com/UnioDex/UnioCraft/blob/master/Sezon3.md)
+- __[Lobi] [3.0.0]__ Yeni lobiye geçildi. Daha fazla detay için [tıklayın.] (https://github.com/UnioDex/UnioCraft/blob/master/Sezon3.md)
