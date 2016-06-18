@@ -5,7 +5,7 @@ Eskiden sunucunun belli bir bölümünde yapılan kurallara aykırı davranışl
 
 #### Cezalandırma Süreleri
 ##### Sohbet Cezaları
-Eski sistemde küfür, hakaret, spam içerikli mesajlara 1-7 gün arası susturma verilmekteydi. Artık küfür, hakaret, spam ya da kurallara aykırı yazılan tüm mesajlara 14 gün susturma cezası verilecektir. Kişi daha önce 3 kez susturma cezası aldıysa 4. ceza geçici olarak sunucudan uzaklaştırma olacaktır. Bu süre kişinin durumuna göre 7-30 gün arası değişecektir.
+Eski sistemde küfür, hakaret, spam içerikli mesajlara 1-7 gün arası susturma verilmekteydi. Artık küfür, hakaret, spam ya da kurallara aykırı yazılan tüm mesajlara 14 gün susturma cezası verilecektir. Kişi daha önce 3 kez susturma cezası aldıysa 4. ceza geçici olarak sunucudan uzaklaştırma olacaktır. Bu süre kişinin durumuna göre 7-30 gün arası değişecektir. Kişi hala devam ederse süresiz uzaklaştırma cezası alacaktır.
 
 ##### Hile, Oyun Açıklarından Yararlanma ve Rahatsızlık Verme
 Hile kullanan oyuncular eski sistemde de olduğu gibi sınırsız olarak uzaklaştırma cezasına çarptırılacaktır. Ancak kişinin sunucudaki oynama süresi, oyun içindeki durumları gibi durumlar göz önünde bulundurarak uzaklaştırma cezası 30-120 gün süreli uzaklaştırma cezasına çevrilebilir. Oyun açıklarından yararlanma, sunucu geneline rahatsızlık verme gibi durumlarda da aynı cezalandırma sistemi uygulanacaktır.
