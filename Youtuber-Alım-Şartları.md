@@ -1,7 +1,7 @@
 **DİKKAT:** Sunucumuzda Youtuber sistemi yeni yeni oluşmaya başlıyor. Bu yüzden burada yazılanlar sürekli değişebilir.
 ***
 ### Youtuber nedir?
-Youtuber sunucumuzda olan bir rütbedir. Şu an için sadece SurvivalGames ve Lobi sunucularımızda aktifir. SurvivalGames'te HERO, Lobi'de VIP özelliklerine sahiptir.
+Youtuber sunucumuzda olan bir rütbedir. Şu an için sadece SurvivalGames, Skyblock ve Lobi sunucularımızda aktifir. SurvivalGames'te HERO, Skyblock'ta VIP ve Lobi'de VIP özelliklerine sahiptir.
 
 ### Nasıl Youtuber olurum?
 Youtuber olmak için bazı ön koşullar vardır. Ön koşulları sağlayan kişiler için yönetim grubunda bir toplantı yapılır ve oylama yapılır. Oylama sonucunda Youtuber alımı gerçekleştirilir ya da gerçekleştirilmez. Eğer ön koşullara uyduğunuzu düşünüyorsanız basvuru@uniocraft.com adresine isteğinizle ilgili mail atınız.
