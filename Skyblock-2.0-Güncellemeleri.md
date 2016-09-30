@@ -74,4 +74,5 @@ Spawner satın aldıktan sonra gereken 10 dakika bekleme şartı kaldırıldı. 
 - Lagı önlemek için ada başına yaratık sınırı koyuldu. Lagı önlemek için bunun gibi birkaç limitleme daha yapıldı.
 - Savaştan kaçma plugini değiştirildi. Artık /logout adında savaştayken sunucudan eşyalarınızı düşürmeden çıkabileceğiniz bir komut var (10 saniye boyunca hareket edilmemesi gerekiyor).
 - Başkalarının adasındaki pastayı yeme sorunu düzeltildi.
+- Yenilenmiş /reply komutu! Reply komutu artık size en son mesaj atan kişiye değil, sizin en son mesaj attığınız kişiye mesaj gönderiyor.
 - Ve buraya yazamadığımız yüzlerce değişiklik!
