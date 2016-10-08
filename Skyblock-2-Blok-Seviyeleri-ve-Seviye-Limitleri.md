@@ -1,6 +1,8 @@
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
 **Listede Olmayan Bloklar:** Listede olmayan her blok 1 ada tecrübe puanı etmektedir.<br>
+**Adadaki Blok Sayısını Görme:** /island info komutuyla adanızdaki blokları ve blokların verdiği levelleri görebilirsiniz.
+
 
 | Blok ID | Blok İsmi                      | Blok Puanı | Blok Limiti |
 |---------|--------------------------------|------------|-------------|
