@@ -1,5 +1,7 @@
+**Son Seviye Güncellemesi:** Skyblock2 1.4 - 9.10.2016 - 22:26<br>
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
+**Neden Limit Var:** Bazı bloklarla seviye kasmak diğer bloklara göre daha kolaydır ya da satış fiyatı daha ucuzdur. Düşük seviyedeyken ucuza seviye kasabilirsiniz ancak limitleri doldurduktan sonra seviye kasmak zorlaşacaktır. Denge sağlanması için limitler koyuldu.<br>
 **Listede Olmayan Bloklar:** Listede olmayan her blok 1 ada tecrübe puanı etmektedir.<br>
 **Adadaki Blok Sayısını Görme:** /island info komutuyla adanızdaki blokları ve blokların verdiği levelleri görebilirsiniz.
 
@@ -25,8 +27,8 @@
 | 9       | Sabit Su                       | 0          | 0           |
 | 10      | Lav                            | 0          | 0           |
 | 11      | Sabit Lav                      | 0          | 0           |
-| 12      | Kum                            | 1.25       | 0           |
-| 12:1    | Kırmızı Kum                    | 1.25       | 0           |
+| 12      | Kum                            | 1.25       | 10000       |
+| 12:1    | Kırmızı Kum                    | 1.25       | 10000       |
 | 13      | Çakıl                          | 1.25       | 0           |
 | 14      | Altın Cevheri                  | 5          | 0           |
 | 15      | Demir Cevheri                  | 5          | 0           |
@@ -35,10 +37,10 @@
 | 18      | Tüm Yapraklar                  | 0          | 0           |
 | 19      | Sünger                         | 5          | 100         |
 | 19:1    | Islak Sünger                   | 5          | 100         |
-| 20      | Cam                            | 2.5        | 0           |
+| 20      | Cam                            | 2.5        | 4000        |
 | 21      | Lapis Lazuli Cevheri           | 5          | 0           |
-| 22      | Lapis Bloğu                    | 5          | 0           |
-| 24      | Kumtaşı                        | 2.5        | 0           |
+| 22      | Lapis Bloğu                    | 5          | 10000       |
+| 24      | Kumtaşı                        | 2.5        | 10000       |
 | 25      | Nota Bloğu                     | 2          | 100         |
 | 26      | Yatak                          | 0          | 0           |
 | 27      | Güçlendirilmiş Ray             | 1          | 0           |
@@ -52,7 +54,7 @@
 | 41      | Altın Bloğu                    | 20         | 0           |
 | 42      | Demir Bloğu                    | 10         | 10000       |
 | 43:0    | İkili Taş Basamak              | 1          | 0           |
-| 43:1    | İkili Kumtaşı Basamak          | 2          | 0           |
+| 43:1    | İkili Kumtaşı Basamak          | 2          | 5000        |
 | 43:2    | İkili Tahta Basamak            | 1          | 5000        |
 | 43:3    | İkili Kırıktaş Basamak         | 1          | 5000        |
 | 43:4    | İkili Tuğla Basamak            | 4          | 400         |
@@ -60,7 +62,7 @@
 | 43:6    | İkili Nether Tuğlası Basamağı  | 4          | 400         |
 | 43:7    | İkili Kuvars Basamak           | 2          | 400         |
 | 44:0    | Taş Basamak                    | 0.5        | 0           |
-| 44:1    | Kumtaşı Basamak                | 1          | 0           |
+| 44:1    | Kumtaşı Basamak                | 1          | 5000        |
 | 44:2    | Tahta Basamak                  | 0.5        | 5000        |
 | 44:3    | Kırıktaş Basamak               | 0.5        | 5000        |
 | 44:4    | Tuğla Basamak                  | 2          | 400         |
@@ -71,7 +73,7 @@
 | 46      | TNT                            | 0          | 0           |
 | 47      | Kitaplık                       | 2          | 1000        |
 | 48      | Yosunlu Kırıktaş               | 1          | 0           |
-| 49      | Obsidiyen                      | 10         | 2500        |
+| 49      | Obsidiyen                      | 5          | 500         |
 | 51      | Ateş                           | 0          | 0           |
 | 53      | Tahta Merdiven                 | 1.5        | 0           |
 | 55      | Kızıltaş Bağı                  | 0          | 0           |
@@ -171,10 +173,10 @@
 | 176     | Ayaklı Flama                   | 1          | 0           |
 | 177     | Duvar Flaması                  | 1          | 0           |
 | 178     | Isınmış Güneş Sensörü          | 1          | 0           |
-| 179     | Kırmızı Kumtaşı                | 2.5        | 0           |
-| 180     | Kırmızı Kumtaşı Merdiveni      | 2          | 0           |
-| 181     | İkili Kırmızı Kumtaşı Basamak  | 1          | 0           |
-| 182     | Kırmızı Kumtaşı Basamak        | 0.5        | 0           |
+| 179     | Kırmızı Kumtaşı                | 2.5        | 10000       |
+| 180     | Kırmızı Kumtaşı Merdiveni      | 2          | 10000       |
+| 181     | İkili Kırmızı Kumtaşı Basamak  | 1          | 10000       |
+| 182     | Kırmızı Kumtaşı Basamak        | 0.5       | 10000       |
 | 183     | Ladin Çit Kapısı               | 1          | 0           |
 | 184     | Huş Çit Kapısı                 | 1          | 0           |
 | 185     | Orman Ağacı Çit Kapısı         | 1          | 0           |
