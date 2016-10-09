@@ -155,7 +155,7 @@
 | 156     | Kuvars Merdiveni               | 1.75       | 0           |
 | 157     | Aktivatör Ray                  | 1          | 0           |
 | 159     | Boyalı Killer                  | 5          | 0           |
-| 160     | Tüm İnce Camlar                | 1          | 10000       |
+| 160     | Tüm Renkli İnce Camlar         | 1          | 10000       |
 | 161     | Akasya ve Koyu Meşe Yaprakları | 0          | 0           |
 | 162     | Akasya ve Koyu Meşe Odunları   | 2          | 20000       |
 | 163     | Akasya Merdivenleri            | 1          | 0           |
