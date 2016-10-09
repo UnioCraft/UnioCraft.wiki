@@ -107,6 +107,7 @@
 | 99      | Kahverengi Mantar Blok         | 3          | 2000        |
 | 100     | Kırmızı Mantar Blok            | 3          | 2000        |
 | 101     | Demir Çit                      | 3          | 1000        |
+| 102     | İnce Cam                       | 1          | 10000       |
 | 103     | Karpuz Blok                    | 0          | 0           |
 | 104     | Balkabağı Kökü                 | 0          | 0           |
 | 105     | Karpuz Kçkü                    | 0          | 0           |
@@ -154,6 +155,7 @@
 | 156     | Kuvars Merdiveni               | 1.75       | 0           |
 | 157     | Aktivatör Ray                  | 1          | 0           |
 | 159     | Boyalı Killer                  | 5          | 0           |
+| 160     | Tüm İnce Camlar                | 1          | 10000       |
 | 161     | Akasya ve Koyu Meşe Yaprakları | 0          | 0           |
 | 162     | Akasya ve Koyu Meşe Odunları   | 2          | 20000       |
 | 163     | Akasya Merdivenleri            | 1          | 0           |
