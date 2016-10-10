@@ -52,7 +52,7 @@
 | 35      | Tüm Yünler                     | 1          | 0           |
 | 36      | Piston Parçası                 | 0          | 0           |
 | 41      | Altın Bloğu                    | 20         | 0           |
-| 42      | Demir Bloğu                    | 10         | 10000       |
+| 42      | Demir Bloğu                    | 7.5        | 5000        |
 | 43:0    | İkili Taş Basamak              | 1          | 0           |
 | 43:1    | İkili Kumtaşı Basamak          | 2          | 5000        |
 | 43:2    | İkili Tahta Basamak            | 1          | 5000        |
