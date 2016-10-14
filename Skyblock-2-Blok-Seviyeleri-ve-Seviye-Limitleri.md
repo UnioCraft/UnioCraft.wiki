@@ -1,4 +1,4 @@
-**Son Seviye Güncellemesi:** Skyblock2 1.4 - 9.10.2016 - 22:26<br>
+**Son Seviye Güncellemesi:** Skyblock2 BETA1.6 - 14.10.2016 - 13:00<br>
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
 **Neden Limit Var:** Bazı bloklarla seviye kasmak diğer bloklara göre daha kolaydır ya da satış fiyatı daha ucuzdur. Düşük seviyedeyken ucuza seviye kasabilirsiniz ancak limitleri doldurduktan sonra seviye kasmak zorlaşacaktır. Denge sağlanması için limitler koyuldu.<br>
