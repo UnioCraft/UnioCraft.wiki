@@ -116,7 +116,7 @@
 | 108     | Tuğla Merdivenler              | 3          | 400         |
 | 109     | Taş Tuğla Merdivenler          | 1.75       | 1000        |
 | 110     | Miselyum                       | 2          | 1000        |
-| 112     | Nether Tuğlası                 | 4          | 400         |
+| 112     | Nether Tuğlası                 | 4          | 10000       |
 | 113     | Nether Çiti                    | 2          | 1000        |
 | 114     | Nether Tuğlası Merdivenleri    | 3          | 800         |
 | 116     | Büyü Masası                    | 10         | 10          |
