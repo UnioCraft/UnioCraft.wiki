@@ -69,7 +69,7 @@
 | 44:5    | Taş Tuğla Basamak              | 0.75       | 0           |
 | 44:6    | Nether Tuğlası Basamağı        | 2          | 400         |
 | 44:7    | Kuvars Basamak                 | 1          | 400         |
-| 45      | Tuğla                          | 4          | 400         |
+| 45      | Tuğla                          | 4          | 20000       |
 | 46      | TNT                            | 0          | 0           |
 | 47      | Kitaplık                       | 2          | 1000        |
 | 48      | Yosunlu Kırıktaş               | 1          | 0           |
@@ -103,7 +103,7 @@
 | 92      | Pasta                          | 3          | 100         |
 | 95      | Tüm Boyalı Camlar              | 2.5        | 0           |
 | 96      | Tuzak Kapısı                   | 0          | 0           |
-| 98      | Taş Tuğla                      | 2.5        | 4000        |
+| 98      | Taş Tuğla                      | 2.5        | 40000       |
 | 99      | Kahverengi Mantar Blok         | 3          | 2000        |
 | 100     | Kırmızı Mantar Blok            | 3          | 2000        |
 | 101     | Demir Çit                      | 3          | 1000        |
