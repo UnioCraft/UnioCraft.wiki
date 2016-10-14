@@ -39,7 +39,7 @@
 | 19:1    | Islak Sünger                   | 5          | 100         |
 | 20      | Cam                            | 2.5        | 4000        |
 | 21      | Lapis Lazuli Cevheri           | 5          | 0           |
-| 22      | Lapis Bloğu                    | 5          | 10000       |
+| 22      | Lapis Bloğu                    | 5          | 20000       |
 | 24      | Kumtaşı                        | 2.5        | 10000       |
 | 25      | Nota Bloğu                     | 2          | 100         |
 | 26      | Yatak                          | 0          | 0           |
@@ -178,7 +178,7 @@
 | 179     | Kırmızı Kumtaşı                | 2.5        | 10000       |
 | 180     | Kırmızı Kumtaşı Merdiveni      | 2          | 10000       |
 | 181     | İkili Kırmızı Kumtaşı Basamak  | 1          | 10000       |
-| 182     | Kırmızı Kumtaşı Basamak        | 0.5       | 10000       |
+| 182     | Kırmızı Kumtaşı Basamak        | 0.5        | 10000       |
 | 183     | Ladin Çit Kapısı               | 1          | 0           |
 | 184     | Huş Çit Kapısı                 | 1          | 0           |
 | 185     | Orman Ağacı Çit Kapısı         | 1          | 0           |
