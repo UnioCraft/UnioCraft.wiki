@@ -8,12 +8,15 @@ Youtuber olmak için bazı ön koşullar vardır. Ön koşulları sağlayan kiş
 
 ### Ön Koşullar nelerdir?
 - En az 5.000 abone sahibi olmalısınız.
+- Kanalda en az 25 video olmalıdır. Bunların en az 5 tanesi UnioCraft'ta çekilmiş olmalıdır.
 - Aboneler aktif olmalı ve hiç bir şekilde bot üyeliklerle oluşturulmuş olmamalı.
 - Kanalın izlenme, beğenme ve yorum oranları abone oranlarıyla denk olmalı. Çok yüksek bir abone sayısına çok düşük izlenme, yorum veya beğeni geliyorsa abonelerin aktif olmadığı veya bot olduğu anlaşılır.
 - Sunucumuzda en az 3 video çekmiş olmalısınız. Ayrıca Youtuber rütbesini aldıktan sonra her hafta en az bir video atmaya devam etmelisiniz.
 - En az 16 yaşında olmalısınız.
 - Videonun kalitesi en azından izlenebilir seviyede olmalı.
 - Video tamamen küfür, hakaret vb. unsurlarla oluşmamalı.
+
+**Youtube kanalının büyüklüğüne göre şartlar değiştirilebilir.**
 
 ### Youtuber olmak bana ne kazandırır?
 - Sınırsız olarak VIP özelliklerine sahip olursunuz.
