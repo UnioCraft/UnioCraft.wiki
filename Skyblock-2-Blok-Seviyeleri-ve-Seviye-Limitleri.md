@@ -1,4 +1,4 @@
-**Son Seviye Güncellemesi:** Skyblock2 BETA1.6 - 14.10.2016 - 13:00<br>
+**Son Seviye Güncellemesi:** Skyblock2 BETA1.8 - 4.11.2016 - 00:32<br>
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
 **Neden Limit Var:** Bazı bloklarla seviye kasmak diğer bloklara göre daha kolaydır ya da satış fiyatı daha ucuzdur. Düşük seviyedeyken ucuza seviye kasabilirsiniz ancak limitleri doldurduktan sonra seviye kasmak zorlaşacaktır. Denge sağlanması için limitler koyuldu.<br>
@@ -163,9 +163,9 @@
 | 165     | Balçık Bloğu                   | 10         | 1000        |
 | 166     | Bariyer                        | 0          | 0           |
 | 167     | Demir Tuzak Kapısı             | 2          | 0           |
-| 168     | Prizmarin                      | 5          | 0           |
-| 168:1   | Prizmarin Tuğlası              | 5          | 0           |
-| 168:2   | Koyu Prizmarin                 | 5          | 0           |
+| 168     | Prizmarin                      | 2          | 0           |
+| 168:1   | Prizmarin Tuğlası              | 2          | 0           |
+| 168:2   | Koyu Prizmarin                 | 2          | 0           |
 | 169     | Deniz Feneri                   | 10         | 100         |
 | 170     | Saman Balyası                  | 1          | 0           |
 | 171     | Halı                           | 1          | 0           |
