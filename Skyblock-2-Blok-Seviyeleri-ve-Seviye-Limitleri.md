@@ -1,4 +1,4 @@
-**Son Seviye Güncellemesi:** Skyblock2 BETA1.8 - 4.11.2016 - 00:32<br>
+**Son Seviye Güncellemesi:** Skyblock2 BETA1.9 - 19.11.2016 - 13:34<br>
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
 **Neden Limit Var:** Bazı bloklarla seviye kasmak diğer bloklara göre daha kolaydır ya da satış fiyatı daha ucuzdur. Düşük seviyedeyken ucuza seviye kasabilirsiniz ancak limitleri doldurduktan sonra seviye kasmak zorlaşacaktır. Denge sağlanması için limitler koyuldu.<br>
@@ -101,7 +101,7 @@
 | 90      | Portal                         | 0          | 0           |
 | 91      | Jack'o'Lantern                 | 2          | 10000       |
 | 92      | Pasta                          | 3          | 100         |
-| 95      | Tüm Boyalı Camlar              | 2.5        | 0           |
+| 95      | Tüm Boyalı Camlar              | 2.5        | 40000       |
 | 96      | Tuzak Kapısı                   | 0          | 0           |
 | 98      | Taş Tuğla                      | 2.5        | 40000       |
 | 99      | Kahverengi Mantar Blok         | 3          | 2000        |
