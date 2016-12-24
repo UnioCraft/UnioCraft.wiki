@@ -1,4 +1,4 @@
-**Son Seviye Güncellemesi:** Skyblock2 BETA1.9 - 19.11.2016 - 13:34<br>
+**Son Seviye Güncellemesi:** Skyblock2 BETA1.10 - 24.12.2016 - 16:18<br>
 **Blok Puanı:** Blok puanı 1 blok başına kaç ada tecrübe puanı alacaınız gösterir. Her 100 ada tecrübe puanı 1 ada seviyesi etmektedir.<br>
 **Blok Limiti:** Belirtilen limiti aştıktan sonraki koyduğunuz bloklarda ekstra ada tecrübe puanı verilmeyecektir.<br>
 **Neden Limit Var:** Bazı bloklarla seviye kasmak diğer bloklara göre daha kolaydır ya da satış fiyatı daha ucuzdur. Düşük seviyedeyken ucuza seviye kasabilirsiniz ancak limitleri doldurduktan sonra seviye kasmak zorlaşacaktır. Denge sağlanması için limitler koyuldu.<br>
@@ -154,7 +154,7 @@
 | 155     | Kuvars Bloğu                   | 2          | 0           |
 | 156     | Kuvars Merdiveni               | 1.75       | 0           |
 | 157     | Aktivatör Ray                  | 1          | 0           |
-| 159     | Boyalı Killer                  | 5          | 0           |
+| 159     | Boyalı Killer                  | 5          | 10000       |
 | 160     | Tüm Renkli İnce Camlar         | 1          | 10000       |
 | 161     | Akasya ve Koyu Meşe Yaprakları | 0          | 0           |
 | 162     | Akasya ve Koyu Meşe Odunları   | 2          | 20000       |
@@ -163,9 +163,9 @@
 | 165     | Balçık Bloğu                   | 10         | 1000        |
 | 166     | Bariyer                        | 0          | 0           |
 | 167     | Demir Tuzak Kapısı             | 2          | 0           |
-| 168     | Prizmarin                      | 2          | 0           |
-| 168:1   | Prizmarin Tuğlası              | 2          | 0           |
-| 168:2   | Koyu Prizmarin                 | 2          | 0           |
+| 168     | Prizmarin                      | 2          | 20000       |
+| 168:1   | Prizmarin Tuğlası              | 2          | 20000       |
+| 168:2   | Koyu Prizmarin                 | 2          | 20000       |
 | 169     | Deniz Feneri                   | 10         | 100         |
 | 170     | Saman Balyası                  | 1          | 0           |
 | 171     | Halı                           | 1          | 0           |
