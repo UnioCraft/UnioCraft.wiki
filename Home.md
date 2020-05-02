@@ -1,1 +1,1 @@
-Welcome to the UnioCraft wiki!
+This page is outdated. All the data are here for archive purposes.
